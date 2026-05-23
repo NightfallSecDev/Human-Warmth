@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Human Warmth | Counseling & Coaching</title>
+    <meta name="description" content="Personalized coaching, counseling, and boutique services tailored to your human needs.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">Human Warmth</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Find clarity.<br>Embrace growth.</h1>
+                <p>Personalized coaching and counseling tailored to your unique journey. No algorithms, just human connection and thoughtful guidance.</p>
+                <a href="#start" class="btn" onclick="document.querySelector('.widget-toggle').click(); return false;">Start the Conversation</a>
+            </div>
+            <div class="hero-image">
+                <img src="images/hero.jpg" alt="Warm portrait of counselor">
+            </div>
+        </section>
+
+        <section class="mt-2 mb-2">
+            <div class="hand-drawn-border text-center">
+                <h2>"My approach is rooted in authentic listening."</h2>
+                <p>Every individual requires a different path. We co-create the roadmap together.</p>
+            </div>
+        </section>
+
+        <!-- Section 1: Who We Help -->
+        <section class="mt-4 mb-2 pt-2">
+            <h2 class="text-center mb-2">Who We Help</h2>
+            <div class="grid-3">
+                <div class="card text-center">
+                    <div class="icon">🌱</div>
+                    <h3>Individuals</h3>
+                    <p>Seeking clarity, overcoming burnout, and navigating life transitions.</p>
+                </div>
+                <div class="card text-center">
+                    <div class="icon">🤝</div>
+                    <h3>Couples</h3>
+                    <p>Looking to improve communication, deepen intimacy, and resolve conflict.</p>
+                </div>
+                <div class="card text-center">
+                    <div class="icon">🚀</div>
+                    <h3>Professionals</h3>
+                    <p>Wanting to advance their careers, build confidence, and find purpose.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Our Approach / Process -->
+        <section class="mt-4 mb-2">
+            <h2 class="text-center mb-2">Our Approach</h2>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">01</div>
+                    <h3>Connection</h3>
+                    <p>We start with a conversation, ensuring we are the right fit for your unique needs.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">02</div>
+                    <h3>Exploration</h3>
+                    <p>Together, we dig deep into your current challenges and outline your goals.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">03</div>
+                    <h3>Growth</h3>
+                    <p>With consistent support, we navigate the path forward, celebrating every milestone.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Featured Services -->
+        <section class="mt-4 mb-2">
+            <h2 class="text-center mb-2">Featured Services</h2>
+            <ul class="service-list">
+                <li class="service-row">
+                    <div>
+                        <h3>Individual Counseling</h3>
+                        <p>A 60-minute one-on-one session to navigate life's challenges.</p>
+                    </div>
+                    <div class="service-price">$120 / hr</div>
+                </li>
+                <li class="service-row">
+                    <div>
+                        <h3>Career Tutoring</h3>
+                        <p>Guidance for transitions, resume building, and interview prep.</p>
+                    </div>
+                    <div class="service-price">$90 / hr</div>
+                </li>
+            </ul>
+            <div class="text-center mt-2">
+                <a href="services.html" class="btn btn-outline">View All Services</a>
+            </div>
+        </section>
+
+        <!-- Section 4: Testimonials -->
+        <section class="mt-4 mb-2">
+            <h2 class="text-center mb-2">Kind Words</h2>
+            <div class="grid-2">
+                <div class="hand-drawn-border">
+                    <p>"Elena's approach completely changed how I view my career path. She didn't just give advice; she helped me find my own voice."</p>
+                    <p class="mt-2" style="color: var(--sage-green);"><strong>— Sarah T.</strong></p>
+                </div>
+                <div class="hand-drawn-border">
+                    <p>"The warmest, most understanding environment I've ever experienced in therapy. It truly feels like a sanctuary."</p>
+                    <p class="mt-2" style="color: var(--sage-green);"><strong>— Michael R.</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Newsletter / Resources -->
+        <section class="mt-4 mb-4 text-center">
+            <div class="newsletter-box hand-drawn-border" style="max-width: 700px; margin: 0 auto; background-color: var(--sage-green); color: white; border-color: var(--sage-green);">
+                <h2 style="color: white;">A Note in Your Inbox</h2>
+                <p>Join our monthly newsletter for reflections, tools, and gentle reminders for human growth.</p>
+                <form class="mt-2" style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                    <input type="email" placeholder="Your email address" class="input-field" style="margin-bottom: 0; max-width: 300px; border-color: white; color: var(--text-dark);">
+                    <button type="button" class="btn" style="background-color: white; color: var(--sage-green);">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Floating Onboarding Conversational Helper -->
+    <div class="onboarding-widget" id="onboardingWidget">
+        <button class="widget-toggle" id="widgetToggle" aria-label="Open chat">
+            💬
+        </button>
+        <div class="widget-panel" id="widgetPanel">
+            <div class="widget-header">
+                <span>Let's Connect</span>
+                <button class="close-btn" id="closeWidget">×</button>
+            </div>
+            <div class="widget-body" id="widgetBody">
+                <!-- Content injected by app.js -->
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Human Warmth</title>
+    <meta name="description" content="Discover our counseling, tutoring, and boutique personal services.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">Human Warmth</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1 class="text-center">Our Services</h1>
+        <p class="text-center" style="max-width: 600px; margin: 0 auto;">Select from our range of personalized sessions. We offer sliding scale options and custom packages tailored to your unique situation.</p>
+
+        <ul class="service-list">
+            <li class="service-row">
+                <div>
+                    <h3>Individual Counseling</h3>
+                    <p>A 60-minute one-on-one session to navigate life's challenges.</p>
+                </div>
+                <div class="service-price">$120 / hr</div>
+            </li>
+            <li class="service-row">
+                <div>
+                    <h3>Couples Coaching</h3>
+                    <p>Building better communication and deeper understanding.</p>
+                </div>
+                <div class="service-price">$160 / hr</div>
+            </li>
+            <li class="service-row">
+                <div>
+                    <h3>Career Tutoring</h3>
+                    <p>Guidance for transitions, resume building, and interview prep.</p>
+                </div>
+                <div class="service-price">$90 / hr</div>
+            </li>
+            <li class="service-row">
+                <div>
+                    <h3>Group Wellness Workshop</h3>
+                    <p>Intimate group settings focusing on mindfulness and community.</p>
+                </div>
+                <div class="service-price">$45 / session</div>
+            </li>
+        </ul>
+
+        <div class="hand-drawn-border text-center" style="max-width: 700px; margin: 4rem auto;">
+            <h3>Not sure where to start?</h3>
+            <p>Our conversational helper will guide you to the right choice based on your current feelings and goals.</p>
+            <button class="btn mt-2" onclick="document.querySelector('.widget-toggle').click()">Find My Path</button>
+        </div>
+    </main>
+
+    <!-- Floating Onboarding Conversational Helper -->
+    <div class="onboarding-widget" id="onboardingWidget">
+        <button class="widget-toggle" id="widgetToggle" aria-label="Open chat">
+            💬
+        </button>
+        <div class="widget-panel" id="widgetPanel">
+            <div class="widget-header">
+                <span>Let's Connect</span>
+                <button class="close-btn" id="closeWidget">×</button>
+            </div>
+            <div class="widget-body" id="widgetBody">
+                <!-- Content injected by app.js -->
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

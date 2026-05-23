@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Human Warmth</title>
+    <meta name="description" content="Learn more about our human-centric coaching and counseling philosophy.">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            margin-top: 3rem;
+        }
+        .philosophy-list {
+            list-style: none;
+            padding: 0;
+        }
+        .philosophy-list li {
+            margin-bottom: 1.5rem;
+            position: relative;
+            padding-left: 2rem;
+        }
+        .philosophy-list li::before {
+            content: "🌿";
+            position: absolute;
+            left: 0;
+            top: 2px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">Human Warmth</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1 class="text-center">About Our Practice</h1>
+        
+        <div class="about-grid">
+            <div>
+                <div class="hand-drawn-border">
+                    <img src="images/about.jpg" alt="Counseling session" style="width: 100%; border-radius: 10px;">
+                    <h3 class="mt-2">Elena Rostova, Lead Coach</h3>
+                    <p>With over a decade of experience, I reject the 'one-size-fits-all' model. I believe in messy, beautiful human growth.</p>
+                </div>
+            </div>
+            
+            <div>
+                <h2>Our Philosophy</h2>
+                <p>We built this space as a sanctuary away from the hyper-optimized, machine-driven world. Healing and growth take time, patience, and warmth.</p>
+                
+                <ul class="philosophy-list mt-2">
+                    <li><strong>Active Listening:</strong> We hear what isn't being said.</li>
+                    <li><strong>Pacing:</strong> We move at your speed, whether it's a sprint or a gentle walk.</li>
+                    <li><strong>Holistic Approach:</strong> Mind, body, and environment are all connected.</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <!-- Floating Onboarding Conversational Helper -->
+    <div class="onboarding-widget" id="onboardingWidget">
+        <button class="widget-toggle" id="widgetToggle" aria-label="Open chat">
+            💬
+        </button>
+        <div class="widget-panel" id="widgetPanel">
+            <div class="widget-header">
+                <span>Let's Connect</span>
+                <button class="close-btn" id="closeWidget">×</button>
+            </div>
+            <div class="widget-body" id="widgetBody">
+                <!-- Content injected by app.js -->
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

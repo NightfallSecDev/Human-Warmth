@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Human Warmth</title>
+    <meta name="description" content="Reach out and let's start the conversation.">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: flex-start;
+            margin-top: 3rem;
+        }
+        .contact-info-list {
+            list-style: none;
+            padding: 0;
+            margin-top: 2rem;
+        }
+        .contact-info-list li {
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+        @media (max-width: 768px) {
+            .contact-grid { grid-template-columns: 1fr; gap: 2rem; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">Human Warmth</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <main class="container mb-4">
+        <h1 class="text-center">Let's Connect</h1>
+        <p class="text-center" style="max-width: 600px; margin: 0 auto;">We believe in human connection over automated systems. Reach out directly or use our conversational guide to find the best path forward.</p>
+
+        <div class="contact-grid">
+            <div>
+                <h2>Direct Contact</h2>
+                <p>Feel free to send a direct message, give us a call, or visit our physical sanctuary.</p>
+                <ul class="contact-info-list">
+                    <li><strong>📍 Location:</strong><br>124 Haven Lane, Wellness District, City</li>
+                    <li><strong>📧 Email:</strong><br><a href="mailto:hello@humanwarmth.com">hello@humanwarmth.com</a></li>
+                    <li><strong>📞 Phone:</strong><br>+1 (555) 123-4567</li>
+                    <li><strong>🕒 Hours:</strong><br>Mon - Fri, 9am - 5pm</li>
+                </ul>
+            </div>
+            
+            <div>
+                <div class="hand-drawn-border text-center">
+                    <h3>Prefer a guided start?</h3>
+                    <p class="mt-2 mb-2">Our conversational helper isn't a robot—it's a thoughtful questionnaire designed to understand where you're at right now before we talk.</p>
+                    <button class="btn" onclick="document.querySelector('.widget-toggle').click(); return false;">Start the Conversation</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Floating Onboarding Conversational Helper -->
+    <div class="onboarding-widget" id="onboardingWidget">
+        <button class="widget-toggle" id="widgetToggle" aria-label="Open chat">
+            💬
+        </button>
+        <div class="widget-panel" id="widgetPanel">
+            <div class="widget-header">
+                <span>Let's Connect</span>
+                <button class="close-btn" id="closeWidget">×</button>
+            </div>
+            <div class="widget-body" id="widgetBody">
+                <!-- Content injected by app.js -->
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
